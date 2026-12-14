@@ -12,13 +12,13 @@
             _gaq.push(['b._setDomainName', 'roblox.com']);
 
             _gaq.push(['b._setCustomVar', 1, 'Visitor', 'Member', 2]);
-                _gaq.push(['b._setPageGroup', 1, 'Home']);
+                _gaq.push(['b._setPageGroup', 1, 'Inventory']);
             _gaq.push(['b._trackPageview']);
 
         _gaq.push(['c._setAccount', 'UA-26810151-2']);
             _gaq.push(['c._setSampleRate', '1']);
             _gaq.push(['c._setDomainName', 'roblox.com']);
-            _gaq.push(['c._setPageGroup', 1, 'Home']);
+            _gaq.push(['c._setPageGroup', 1, 'Inventory']);
 
             (function() {
                 if (!Roblox.browserDoNotTrack) {
