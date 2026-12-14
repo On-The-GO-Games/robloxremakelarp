@@ -1,4 +1,4 @@
 
-"use strict"; angular.module("baseTemplateApp", []).run(['$templateCache', function($templateCache) { 
+"use strict"; angular.module("pageTemplateApp", []).run(['$templateCache', function($templateCache) { 
 
  }]);
